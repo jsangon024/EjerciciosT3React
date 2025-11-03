@@ -12,6 +12,8 @@ import AppProducto3 from './components/E4/A'
 import AppTexto from './components/E4/C'
 import Contador from './components/E4/B'
 import Contador2 from './components/E5/A'
+import FormularioLogin from './components/E5/B'
+import Interruptor from './components/E5/C'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -30,6 +32,8 @@ function App() {
         </a>
       </div>
       <h1>Vite + React</h1>
+      <Interruptor/>
+      <FormularioLogin/>
       <Contador2/>
       <AppTexto/>
       <AppProducto3/>
